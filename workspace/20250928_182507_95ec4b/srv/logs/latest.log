@@ -1,0 +1,31 @@
+[18:25:23] [ServerMain/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[18:25:23] [ServerMain/INFO]: Found new data pack file/bukkit, loading it automatically
+[18:25:25] [ServerMain/INFO]: Loaded 7 recipes
+[18:25:25] [Server thread/INFO]: Starting minecraft server version 1.20.1
+[18:25:25] [Server thread/INFO]: Loading properties
+[18:25:25] [Server thread/INFO]: This server is running Paper version git-Paper-196 (MC: 1.20.1) (Implementing API version 1.20.1-R0.1-SNAPSHOT) (Git: 773dd72)
+[18:25:26] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[18:25:26] [Server thread/INFO]: Using 4 threads for Netty based IO
+[18:25:26] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using 1 I/O threads, 4 worker threads, and gen parallelism of 4 threads
+[18:25:26] [Server thread/WARN]: [!] The timings profiler has been enabled but has been scheduled for removal from Paper in the future.
+    We recommend installing the spark profiler as a replacement: https://spark.lucko.me/
+    For more information please visit: https://github.com/PaperMC/Paper/issues/8948
+[18:25:26] [Server thread/INFO]: Default game type: SURVIVAL
+[18:25:26] [Server thread/INFO]: Generating keypair
+[18:25:26] [Server thread/INFO]: Starting Minecraft server on *:25565
+[18:25:26] [Server thread/INFO]: Using default channel type
+[18:25:26] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[18:25:26] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[18:25:26] [Server thread/INFO]: [WarpLite] Loading server plugin WarpLite v1.0.0
+[18:25:26] [Server thread/INFO]: Preparing level "world"
+[18:25:33] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[18:25:33] [Server thread/INFO]: Time elapsed: 68 ms
+[18:25:33] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[18:25:33] [Server thread/INFO]: Time elapsed: 52 ms
+[18:25:33] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[18:25:33] [Server thread/INFO]: Time elapsed: 39 ms
+[18:25:33] [Server thread/INFO]: [WarpLite] Enabling WarpLite v1.0.0
+[18:25:33] [Server thread/INFO]: [WarpLite] OK_SIGNAL: WarpLite enabled
+[18:25:34] [Server thread/INFO]: Running delayed init tasks
+[18:25:34] [Server thread/INFO]: Done (8.465s)! For help, type "help"
+[18:25:34] [Server thread/INFO]: Timings Reset

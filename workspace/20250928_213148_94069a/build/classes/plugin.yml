@@ -1,0 +1,13 @@
+name: RandomMobSpawn
+version: 1.0.0
+main: com.example.randomMobSpawn.Main
+dependencies:
+  - PaperAPI
+commands:
+  randomSpawn:
+    description: Spawn a random mob within a 10 block radius of the player
+    usage: /<command>
+permissions:
+  randommobspawn.use:
+    description: Allows using the /randomSpawn command
+    default: op

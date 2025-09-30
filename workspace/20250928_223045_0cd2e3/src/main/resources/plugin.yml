@@ -1,0 +1,24 @@
+name: AnyPlugin
+version: 1.0
+main: com.example.any.Main
+dependencies: [Paper]
+commands:
+  mute:
+    description: Mutes the specified player.
+    usage: /mute <player>
+    permission: anyplugin.mute
+  unmute:
+    description: Unmutes the specified player.
+    usage: /unmute <player>
+    permission: anyplugin.unmute
+  mutelist:
+    description: Lists all muted players.
+    usage: /mutelist
+    permission: anyplugin.mutelist
+permissions:
+  anyplugin.mute:
+    description: Allows muting players.
+  anyplugin.unmute:
+    description: Allows unmuting players.
+  anyplugin.mutelist:
+    description: Allows viewing the mute list.

@@ -1,0 +1,21 @@
+name: MutePlus
+version: 1.0.0
+main: com.example.muteplus.Main
+api-version: 1.20
+commands:
+  mute:
+    description: Mutes a player.
+    usage: /mute <player>
+    permission: muteplus.mute
+  unmute:
+    description: Unmutes a player.
+    usage: /unmute <player>
+    permission: muteplus.mute
+  mutelist:
+    description: Lists all muted players.
+    usage: /mutelist
+    permission: muteplus.mute
+permissions:
+  muteplus.mute:
+    description: Allows a player to mute/unmute others and view the mute list.
+    default: op

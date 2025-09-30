@@ -1,0 +1,310 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\services\\codegenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:services\\codegenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\controllers\\generatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:controllers\\generatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\models\\aimanifest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:models\\aimanifest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\llm\\ollamarunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:llm\\ollamarunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\services\\specparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:services\\specparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\models\\designplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:models\\designplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\models\\normalizedspec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:models\\normalizedspec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\models\\generaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:models\\generaterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\llm\\itextgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:llm\\itextgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\llm\\llamarunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:llm\\llamarunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\models\\featurecontracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:models\\featurecontracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\services\\planner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:services\\planner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\services\\intentdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:services\\intentdetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\features\\warpfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:features\\warpfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\features\\genericcommandfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:features\\genericcommandfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\features\\greeterfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:features\\greeterfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|c:\\plugindev\\autopapersmith_mvp\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DEE0C3B0-61C9-C4DD-7C72-6578F6C74229}|AutoPaperSmith_MVP.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DesignPlan.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Models\\DesignPlan.cs",
+              "RelativeDocumentMoniker": "Models\\DesignPlan.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Models\\DesignPlan.cs",
+              "RelativeToolTip": "Models\\DesignPlan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T12:46:00.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NormalizedSpec.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Models\\NormalizedSpec.cs",
+              "RelativeDocumentMoniker": "Models\\NormalizedSpec.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Models\\NormalizedSpec.cs",
+              "RelativeToolTip": "Models\\NormalizedSpec.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T12:45:40.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenerateController.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Controllers\\GenerateController.cs",
+              "RelativeDocumentMoniker": "Controllers\\GenerateController.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Controllers\\GenerateController.cs",
+              "RelativeToolTip": "Controllers\\GenerateController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T12:26:38.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GenerateRequest.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Models\\GenerateRequest.cs",
+              "RelativeDocumentMoniker": "Models\\GenerateRequest.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Models\\GenerateRequest.cs",
+              "RelativeToolTip": "Models\\GenerateRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T12:21:56.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AiManifest.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Models\\AiManifest.cs",
+              "RelativeDocumentMoniker": "Models\\AiManifest.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Models\\AiManifest.cs",
+              "RelativeToolTip": "Models\\AiManifest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T11:44:58.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SpecParser.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Services\\SpecParser.cs",
+              "RelativeDocumentMoniker": "Services\\SpecParser.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Services\\SpecParser.cs",
+              "RelativeToolTip": "Services\\SpecParser.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T09:29:29.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CodeGenService.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Services\\CodeGenService.cs",
+              "RelativeDocumentMoniker": "Services\\CodeGenService.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Services\\CodeGenService.cs",
+              "RelativeToolTip": "Services\\CodeGenService.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAADwv6UAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T09:29:51.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAEcBAAAAAAAAAAAAAFYBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T08:24:39.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OllamaRunner.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\LLM\\OllamaRunner.cs",
+              "RelativeDocumentMoniker": "LLM\\OllamaRunner.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\LLM\\OllamaRunner.cs",
+              "RelativeToolTip": "LLM\\OllamaRunner.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAwDQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T10:42:24.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ITextGenerator.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\LLM\\ITextGenerator.cs",
+              "RelativeDocumentMoniker": "LLM\\ITextGenerator.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\LLM\\ITextGenerator.cs",
+              "RelativeToolTip": "LLM\\ITextGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T10:41:41.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LlamaRunner.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\LLM\\LlamaRunner.cs",
+              "RelativeDocumentMoniker": "LLM\\LlamaRunner.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\LLM\\LlamaRunner.cs",
+              "RelativeToolTip": "LLM\\LlamaRunner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T09:29:05.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FeatureContracts.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Models\\FeatureContracts.cs",
+              "RelativeDocumentMoniker": "Models\\FeatureContracts.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Models\\FeatureContracts.cs",
+              "RelativeToolTip": "Models\\FeatureContracts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T12:09:57.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Planner.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Services\\Planner.cs",
+              "RelativeDocumentMoniker": "Services\\Planner.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Services\\Planner.cs",
+              "RelativeToolTip": "Services\\Planner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T09:29:40.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IntentDetector.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Services\\IntentDetector.cs",
+              "RelativeDocumentMoniker": "Services\\IntentDetector.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Services\\IntentDetector.cs",
+              "RelativeToolTip": "Services\\IntentDetector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T11:31:54.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WarpFeature.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Features\\WarpFeature.cs",
+              "RelativeDocumentMoniker": "Features\\WarpFeature.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Features\\WarpFeature.cs",
+              "RelativeToolTip": "Features\\WarpFeature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T11:32:19.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GenericCommandFeature.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Features\\GenericCommandFeature.cs",
+              "RelativeDocumentMoniker": "Features\\GenericCommandFeature.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Features\\GenericCommandFeature.cs",
+              "RelativeToolTip": "Features\\GenericCommandFeature.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T11:32:53.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GreeterFeature.cs",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Features\\GreeterFeature.cs",
+              "RelativeDocumentMoniker": "Features\\GreeterFeature.cs",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\Features\\GreeterFeature.cs",
+              "RelativeToolTip": "Features\\GreeterFeature.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T11:32:42.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-28T10:43:00.316Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

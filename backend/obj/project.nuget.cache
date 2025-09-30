@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "h5jbCZs8944=",
+  "success": true,
+  "projectFilePath": "C:\\PluginDev\\AutoPaperSmith_MVP\\backend\\AutoPaperSmith_MVP.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC_User\\.nuget\\packages\\communitytoolkit.highperformance\\8.4.0\\communitytoolkit.highperformance.8.4.0.nupkg.sha512",
+    "C:\\Users\\PC_User\\.nuget\\packages\\llamasharp\\0.25.0\\llamasharp.0.25.0.nupkg.sha512",
+    "C:\\Users\\PC_User\\.nuget\\packages\\llamasharp.backend.cpu\\0.25.0\\llamasharp.backend.cpu.0.25.0.nupkg.sha512",
+    "C:\\Users\\PC_User\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\9.0.8\\microsoft.bcl.asyncinterfaces.9.0.8.nupkg.sha512",
+    "C:\\Users\\PC_User\\.nuget\\packages\\microsoft.extensions.ai.abstractions\\9.7.1\\microsoft.extensions.ai.abstractions.9.7.1.nupkg.sha512",
+    "C:\\Users\\PC_User\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.8\\microsoft.extensions.dependencyinjection.abstractions.9.0.8.nupkg.sha512",
+    "C:\\Users\\PC_User\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.8\\microsoft.extensions.logging.abstractions.9.0.8.nupkg.sha512",
+    "C:\\Users\\PC_User\\.nuget\\packages\\microsoft.ml.onnxruntime\\1.23.0\\microsoft.ml.onnxruntime.1.23.0.nupkg.sha512",
+    "C:\\Users\\PC_User\\.nuget\\packages\\microsoft.ml.onnxruntime.managed\\1.23.0\\microsoft.ml.onnxruntime.managed.1.23.0.nupkg.sha512",
+    "C:\\Users\\PC_User\\.nuget\\packages\\system.diagnostics.diagnosticsource\\9.0.8\\system.diagnostics.diagnosticsource.9.0.8.nupkg.sha512",
+    "C:\\Users\\PC_User\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\PC_User\\.nuget\\packages\\system.numerics.tensors\\9.0.8\\system.numerics.tensors.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

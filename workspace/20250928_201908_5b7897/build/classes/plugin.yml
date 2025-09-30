@@ -1,0 +1,12 @@
+name: WarpLitePlugin
+main: com.example.warp.Main
+version: 1.0.0
+api-version: "1.20"
+commands:
+  warp:
+    description: warp set/list/<name>
+    usage: /warp set <name> | /warp list | /warp <name>
+    permission: warplite.use
+permissions:
+  warplite.use:
+    default: true

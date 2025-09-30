@@ -1,0 +1,28 @@
+name: HelloPlugin
+version: 1.20.1
+main: com.example.hello.Main
+description: Stop spamming!
+api-version: 1.20
+commands:
+  mute:
+    description: Mutes the specified player.
+    usage: "/mute <player>"
+    permission: hello.mute
+  unmute:
+    description: Unmutes the specified player.
+    usage: "/unmute <player>"
+    permission: hello.unmute
+  mutelist:
+    description: Lists all muted players.
+    usage: "/mutelist"
+    permission: hello.mutelist
+permissions:
+  hello.mute:
+    description: Allows the player to mute other players.
+    default: op
+  hello.unmute:
+    description: Allows the player to unmute other players.
+    default: op
+  hello.mutelist:
+    description: Allows the player to list all muted players.
+    default: op

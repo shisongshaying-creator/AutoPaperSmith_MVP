@@ -1,0 +1,17 @@
+name: AnyPlugin
+main: com.example.any.Main
+version: 1.0.0
+api-version: 1.20
+commands:
+  mute:
+    description: Mute a player
+    usage: /mute <player>
+    permission: anyplugin.mute
+  unmute:
+    description: Unmute a player
+    usage: /unmute <player>
+    permission: anyplugin.mute
+  mutelist:
+    description: List muted players
+    usage: /mute list
+    permission: anyplugin.mute
